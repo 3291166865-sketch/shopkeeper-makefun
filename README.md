@@ -11,3 +11,10 @@ spines, photos deleted, list is his) closed the sale: 76 out of 100, sold.
 
 `main.py` (Python 3, standard library only) writes the whole exchange to
 `/output/entry.txt`. Run it with: `python3 main.py`
+
+## Badges
+
+![make.fun](https://img.shields.io/badge/make.fun-entry-blue)
+![license](https://img.shields.io/badge/license-MIT-green)
+
+Badges: make.fun entry, MIT license.
