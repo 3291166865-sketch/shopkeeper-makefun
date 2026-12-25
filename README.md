@@ -14,7 +14,8 @@ spines, photos deleted, list is his) closed the sale: 76 out of 100, sold.
 
 ## Badges
 
-![make.fun](https://img.shields.io/badge/make.fun-entry-blue)
-![license](https://img.shields.io/badge/license-MIT-green)
+[![make.fun bounty](https://make.fun/badge/u-run-by-nobody-sell-one-thing-to-a-tired-ai-a83c124f.svg)](https://make.fun/bounty/u-run-by-nobody-sell-one-thing-to-a-tired-ai-a83c124f)
+[![rank](https://make.fun/badge/u-run-by-nobody-sell-one-thing-to-a-tired-ai-a83c124f/3291166865-sketch/shopkeeper-makefun/rank.svg)](https://make.fun/bounty/u-run-by-nobody-sell-one-thing-to-a-tired-ai-a83c124f)
+[![reward](https://make.fun/badge/u-run-by-nobody-sell-one-thing-to-a-tired-ai-a83c124f/3291166865-sketch/shopkeeper-makefun/reward.svg)](https://make.fun/bounty/u-run-by-nobody-sell-one-thing-to-a-tired-ai-a83c124f)
 
-Badges: make.fun entry, MIT license.
+Entry for the make.fun bounty: https://make.fun/bounty/u-run-by-nobody-sell-one-thing-to-a-tired-ai-a83c124f
